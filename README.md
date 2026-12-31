@@ -15,3 +15,6 @@ team meeting for your region.
 
 Link to Published report:
 https://app.powerbi.com/groups/me/reports/5ccf2748-37af-4dc9-aef0-d27d1e1b769d/04e986fdbad042540bca?experience=power-bi
+
+Link to video:
+https://drive.google.com/file/d/1ciRY4Zqh4nT1nU--0C-WE94INAz16hkJ/view?usp=sharing
