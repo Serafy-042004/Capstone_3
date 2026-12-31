@@ -1,4 +1,4 @@
-This project aims to analyze the North Easter part of a virtual book store. The goal is to analyze trends and produce a report outlining recommendations as well as trends on this chain. 
+This project aims to analyze the North Eastern part of a virtual book store. The goal is to analyze trends and produce a report outlining recommendations as well as trends on this chain. 
 Demonstrating the importance of breaking down and cleaning up datasets to better understands trends is the primary focus of this project.
 
 Prompt:
