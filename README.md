@@ -12,3 +12,6 @@ over time and insights into recent sales highlights, to be shared with the regio
 territory managers and individual store managers). You must also identify top-selling books and their
 authors, as well as any other insights that could be useful. You will roll out this report at the management
 team meeting for your region.
+
+Link to Published report:
+https://app.powerbi.com/groups/me/reports/5ccf2748-37af-4dc9-aef0-d27d1e1b769d/04e986fdbad042540bca?experience=power-bi
